@@ -1,0 +1,6 @@
+cobol/bin/
+data/products.json
+data/orders.json
+__pycache__/
+*.pyc
+.venv/
