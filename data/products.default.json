@@ -1,0 +1,74 @@
+[
+  {
+    "code": "CK01",
+    "name": "Classic Choco Chip Cookies",
+    "category": "Cookies",
+    "description": "Chewy centers, crisp edges and dark chocolate chunks. Box of 6.",
+    "price": 180.0,
+    "stock": 30,
+    "emoji": "🍪"
+  },
+  {
+    "code": "CK02",
+    "name": "Brown Butter Oat Cookies",
+    "category": "Cookies",
+    "description": "Toasty brown butter, rolled oats and a pinch of sea salt. Box of 6.",
+    "price": 200.0,
+    "stock": 25,
+    "emoji": "🍪"
+  },
+  {
+    "code": "CK03",
+    "name": "Red Velvet Crinkles",
+    "category": "Cookies",
+    "description": "Soft cocoa crinkles rolled in powdered sugar. Box of 6.",
+    "price": 190.0,
+    "stock": 20,
+    "emoji": "🍪"
+  },
+  {
+    "code": "BR01",
+    "name": "Fudgy Brownies",
+    "category": "Brownies",
+    "description": "Dense, glossy top brownies made with real chocolate. Box of 4.",
+    "price": 220.0,
+    "stock": 18,
+    "emoji": "🍫"
+  },
+  {
+    "code": "BR02",
+    "name": "Salted Caramel Blondies",
+    "category": "Brownies",
+    "description": "Buttery blondies swirled with homemade salted caramel. Box of 4.",
+    "price": 240.0,
+    "stock": 12,
+    "emoji": "🍯"
+  },
+  {
+    "code": "CA01",
+    "name": "Strawberry Shortcake",
+    "category": "Cakes",
+    "description": "Fluffy chiffon, fresh cream and strawberries. 6 inch whole cake.",
+    "price": 650.0,
+    "stock": 6,
+    "emoji": "🍰"
+  },
+  {
+    "code": "CA02",
+    "name": "Chocolate Fudge Cake",
+    "category": "Cakes",
+    "description": "Three layers of moist chocolate cake with fudge frosting. 6 inch.",
+    "price": 720.0,
+    "stock": 5,
+    "emoji": "🎂"
+  },
+  {
+    "code": "CA03",
+    "name": "Banana Walnut Loaf",
+    "category": "Cakes",
+    "description": "Our Sunday classic: ripe bananas and toasted walnuts. 1 loaf.",
+    "price": 320.0,
+    "stock": 3,
+    "emoji": "🍞"
+  }
+]
