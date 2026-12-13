@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunday Oven | Homemade Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🥐</span>
+      <div>
+        <h1>Sunday Oven</h1>
+        <p class="tagline">A cozy neighborhood bakery</p>
+      </div>
+    </div>
+    <p class="hours">Baked fresh every week · Open Sundays, 8 AM to 6 PM</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Homemade cookies, brownies &amp; cakes</p>
+      <h2>Like Sunday morning, in a box.</h2>
+      <p>Pick your treats, set the quantity, and we'll work out your total right away.</p>
+    </div>
+    <ul class="deals">
+      <li><strong>Sunday Sweet Deal</strong><span>10% off orders of ₱1,500 or more</span></li>
+      <li><strong>Free delivery</strong><span>on orders of ₱800 or more (otherwise ₱60)</span></li>
+      <li><strong>Up to 20 per item</strong><span>so there's enough for everyone</span></li>
+    </ul>
+  </section>
+
+  <main class="layout">
+    <section class="shop" aria-labelledby="menu-title">
+      <div class="shop-head">
+        <h2 id="menu-title">Today's menu</h2>
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button class="chip active" data-category="All">All</button>
+          <button class="chip" data-category="Cookies">Cookies</button>
+          <button class="chip" data-category="Brownies">Brownies</button>
+          <button class="chip" data-category="Cakes">Cakes</button>
+        </div>
+      </div>
+      <div id="products" class="product-grid" aria-live="polite">
+        <p class="loading">Warming up the oven...</p>
+      </div>
+    </section>
+
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Your order</h2>
+      <div id="summary-lines" class="summary-lines">
+        <p class="empty">Your basket is empty. Add a treat to get started!</p>
+      </div>
+      <dl class="totals">
+        <div><dt>Items</dt><dd id="total-items">0</dd></div>
+        <div><dt>Subtotal</dt><dd id="subtotal">₱0.00</dd></div>
+        <div><dt>Sunday Sweet Deal</dt><dd id="discount">₱0.00</dd></div>
+        <div><dt>Delivery fee</dt><dd id="delivery">₱0.00</dd></div>
+        <div class="grand"><dt>Total</dt><dd id="total">₱0.00</dd></div>
+      </dl>
+      <p id="message" class="message"></p>
+      <button id="place-order" class="btn-primary" disabled>Place order</button>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Sunday Oven · Made with butter and love</p>
+    <button id="reset" class="link-btn">Reset demo stock</button>
+  </footer>
+
+  <div id="receipt" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+      <p class="receipt-icon" aria-hidden="true">🧁</p>
+      <h2 id="receipt-title">Thank you for your order!</h2>
+      <p class="order-number">Order <strong id="receipt-number"></strong></p>
+      <div id="receipt-lines" class="receipt-lines"></div>
+      <dl class="totals" id="receipt-totals"></dl>
+      <button id="close-receipt" class="btn-primary">Back to the shop</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
